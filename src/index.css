@@ -1,0 +1,65 @@
+:root {
+  --bg: #f7fafc;
+  --bg-2: #eef2f7;
+  --text: #0f172a;
+  --muted: #4b5563;
+  --primary: #2563eb;
+  --primary-dark: #1e40af;
+  --radius: 8px;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+}
+
+/* Page */
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 2rem;
+  font-family: var(--font-sans);
+  background: linear-gradient(180deg, var(--bg), var(--bg-2));
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+/* Headings */
+h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+h2 {
+  margin: 0 0 1rem 0;
+  font-size: clamp(1.125rem, 2.5vw, 1.25rem);
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* Buttons */
+button {
+  margin-right: 20px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  border: 0;
+  padding: 0.55rem 1rem;
+  font-size: 1rem;
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, var(--primary), var(--primary-dark));
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.12);
+  transition: transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+}
+
+button:hover {
+  box-shadow: 0 10px 30px rgba(37, 100, 235, 0.63);
+}
+
+button:active {
+  opacity: 0.95;
+}
